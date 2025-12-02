@@ -1,0 +1,6 @@
+---
+title: "Fall-Time Photos"
+output: html_document
+---
+
+![](/Users/ryder/Documents/DSCF9656.raf.jpg)

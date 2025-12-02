@@ -1,0 +1,16 @@
+---
+title: "About Me"
+output: html_document
+---
+
+#### <br> Hi! I’m Ry, a photographer who somehow turned ***“I like taking pictures of random crap”*** into a whole hobby... and now a website (if I can maintain it). I started shooting because... I have no clue. One day I just started, and at this point my camera is basically an extra limb I carry everywhere. Except for the bathroom, that's gross.
+
+#### <br> This site is going to be where I post my favorite shots, my accidental masterpieces, and the occasional “why did I even take this?” photo. I love nature photography, but I also wander into other styles whenever I convince myself I’m “branching out.”
+
+#### <br> When I’m not taking photos, you can usually find me flying drones, attempting to code, reading, repairing old tech, procrastinating editing, and drowning in schoolwork or telling myself that buying another random gizmo or gadget will absolutely improve my life.
+
+#### <br> Thanks for stopping by! If you want to say hi, send me a message — I respond faster than my camera battery dies (usually).
+
+<br> ![Picture](/Users/ryder/Desktop/website/images/DSCF9533.JPG){width="575" style="display: block; margin: 0 auto"}
+
+<center>**I know. It is the most beautiful self portrait ever taken.**</center>

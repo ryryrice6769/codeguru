@@ -1,0 +1,12 @@
+---
+title: "Welcome to my website"
+output: 
+  html_document:
+    toc: FALSE
+---
+<br>
+Click the links in the menu above to look around.
+
+
+
+

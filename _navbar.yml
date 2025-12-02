@@ -1,0 +1,23 @@
+name: "Ry Shoots"
+title: "Ry Shoots"
+type: inverse
+left:
+  - text: "About Me"
+    menu:
+      - text: " About Me"
+        href: ./aboutme.html
+  - text: "Posts"
+    menu:
+       - text: "Project 1"
+         href: ./project1.html
+       - text: "Project 2"
+         href: ./project2.html
+       - text: "Project 3"
+         href: ./project3.html
+  - text: "Contact Me"
+    href: ./contact.html
+  - text: "The Archives"
+    href: ./archive.html
+right:
+  - icon: fa-github fa-lg
+    href: https://github.com/ryryrice6769

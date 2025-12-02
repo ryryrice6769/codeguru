@@ -1,0 +1,6 @@
+---
+title: "contact"
+output: html_document
+---
+
+rsmitchell3110@gmail.com
